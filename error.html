@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Unavailable</title>
+  <style>
+    :root {
+      --bg-color: #121212;
+      --text-color: #e0e0e0;
+      --accent-color: #00ff99;
+      --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-family);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+      border: 1px solid var(--accent-color);
+      padding: 0.5rem 1rem;
+      border-radius: 0.25rem;
+      transition: background 0.2s, color 0.2s;
+    }
+    a:hover {
+      background: var(--accent-color);
+      color: var(--bg-color);
+    }
+  </style>
+</head>
+<body>
+  <h1>🚧 Site Unavailable</h1>
+  <p>Sorry, the portfolio is currently unavailable. Please check back later.</p>
+  <a href="index.html">Return Home</a>
+</body>
+</html>
